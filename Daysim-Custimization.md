@@ -18,7 +18,7 @@ If a coefficient is missing from F12 file, it means this coefficient is not in u
 OtherHomeBasedTourModeModel.F12
 
 ## Other_Tour_Destination_Choice
-OtherTourDestinationModel.F12
+Modify coefficients below in OtherTourDestinationModel.F12 to add additional utility to the choice model (Make it more attractive). 
 
 Coefficient | Default Value | Description
 ------------|---------------|------------
