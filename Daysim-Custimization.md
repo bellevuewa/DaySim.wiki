@@ -10,6 +10,22 @@ The following modules have been customized. That means we can make a certain cho
 * Work_Tour_Mode_Choice
 
 
+## Other_Home_Based_Tour_Mode_Choice
+OtherHomeBasedTourModeModel.F12
+
+## Other_Tour_Destination_Choice
+OtherTourDestinationModel.F12
+
+## School_Tour_Mode_Choice
+SchoolTourModeModel.F12
+
+## Work_Location_Choice
+WorkLocationModel.F12
+
+## Work_Tour_Mode_Choice
+WorkTourModeModel.F12
+
+
 
 
 
