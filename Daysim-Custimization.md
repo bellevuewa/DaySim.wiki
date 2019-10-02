@@ -9,7 +9,7 @@ The following modules have been customized. That means we can make a certain cho
 * Work_Location_Choice
 * Work_Tour_Mode_Choice
 
-BKRDistrict is used in choice model customization. The BKRDistrict definition can be found [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System/_edit#taz-jurisdiction-subarea-and-other-districts).  
+BKRDistrict is used in choice model customization. The BKRDistrict definition can be found [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System/taz-jurisdiction-subarea-and-other-districts).  
 
 If a coefficient is missing from F12 file, it means this coefficient is not in use. It is equivalent to set its value to zero.  
 
