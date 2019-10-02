@@ -18,7 +18,7 @@ If a coefficient is missing from F12 file, it means this coefficient is not in u
 OtherHomeBasedTourModeModel.F12
 
 ## Other_Tour_Destination_Choice
-Modify coefficients below in OtherTourDestinationModel.F12 to add additional utility to the choice model (Make it more attractive). 
+Modify coefficients below in OtherTourDestinationModel.F12 to add additional utility to the other tour destination choic(Make it more attractive). 
 
 Coefficient | Default Value | Description
 ------------|---------------|------------
@@ -38,7 +38,7 @@ Coefficient | Default Value | Description
 SchoolTourModeModel.F12
 
 ## Work_Location_Choice
-Modify the coefficients below in WorkLocationModel.F12 to add additional utility to the choice models.  
+Modify the coefficients below in WorkLocationModel.F12 to add additional utility to the work location choice.  
 
 Coefficient | Default Value | Description
 ------------|---------------|------------
