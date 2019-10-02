@@ -2,14 +2,14 @@
 
 Check [Region Specific Code](https://github.com/RSGInc/DaySim/wiki/Region-Specific-Code) for additional information from the Daysim developer.  
 
-The following modules have been customized. That means we can make a certain choice more attractive by increase its coefficient value.  
+The following modules have been customized. Additional utilities can be added to the choice models below. These additional utilities make certain choice models more or less attractive.  
 * Other_Home_Based_Tour_Mode_Choice
 * Other_Tour_Destination_Choice
 * School_Tour_Mode_Choice
 * Work_Location_Choice
 * Work_Tour_Mode_Choice
 
-BKRDistrict is used in choice model customization. The BKRDistrict definition can be found [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System/taz-jurisdiction-subarea-and-other-districts).  
+BKRDistrict, a TAZ attribute, divides the modeling area (PSRC region) into multiple districts. The BKRDistrict definition can be found [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System/taz-jurisdiction-subarea-and-other-districts). BKRDistrict is used in choice model customization to adjust flows between BKRDistricts.  
 
 If a coefficient is missing from F12 file, it means this coefficient is not in use. It is equivalent to set its value to zero.  
 
@@ -38,7 +38,21 @@ Coefficient | Default Value | Description
 SchoolTourModeModel.F12
 
 ## Work_Location_Choice
-WorkLocationModel.F12
+Modify the coefficients below in WorkLocationModel.F12 to add additional utility to the choice models.  
+
+Coefficient | Default Value | Description
+------------|---------------|------------
+49|0|Live in Kitsap county, work not in Kitsap county
+91|0|Live in eastside, work in eastside
+92|0|Live in Tacoma, work in Kitsap county
+93|0|Live in Everett/Lynnwood (BKRDistrict 2), work in Everett/Lynnwood (BKRDistrict 2) 
+94|0|Live in Seattle (BKRDistrict 5), work in eastside (BKRDistrict >= 60)
+95|0|Live in west Pierce county, work in TRPC region
+96|0|Live in Tacoma and S Seattle, work in Seattle CBD
+97|0|Live in Kitsap county, work in TRPC region
+99|0|Live in eastside, work in Seattle CBD
+100|0|Live in Kitsap county, work in Seattle CBD
+101|0|Destined to Bellevue downtown
 
 ## Work_Tour_Mode_Choice
 WorkTourModeModel.F12
