@@ -2,7 +2,7 @@
 
 Check [Region Specific Code](https://github.com/RSGInc/DaySim/wiki/Region-Specific-Code) for additional information from the Daysim developer.  
 
-The following modules have been customized. Additional utilities can be added to the choice models below. These additional utilities make certain choice models more or less attractive.  
+The following modules have been customized. Additional utilities have been added to the choice models below. These additional utilities make certain choice models more or less attractive.  
 * Other_Home_Based_Tour_Mode_Choice
 * Other_Tour_Destination_Choice
 * School_Tour_Mode_Choice
