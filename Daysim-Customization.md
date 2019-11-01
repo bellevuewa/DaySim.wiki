@@ -43,8 +43,8 @@ BKRDistrict ID| Descritioin|Origin Specific Variable | Destination Specific Vari
 ## Other_Tour_Destination_Choice
 Modify coefficients below in OtherTourDestinationModel.F12 to add additional utility to the other tour destination choic(Make it more attractive). 
 
-Coefficient | Default Value | Description
-------------|---------------|------------
+Variable    |Coeff Default Value | Description
+------------|--------------------|------------
 115|0|From eastside to Seattle CBD
 116|0|From Kitsap county to TRPC region
 117|0|From Tacoma to Kitsap county
@@ -55,15 +55,15 @@ Coefficient | Default Value | Description
 122|0|Personal business trips with auto mode (SOV/LOV/HOV), from outside of Bellevue downtown to Bellevue downtown
 123|0|Social trips with auto mode (SOV/LOV/HOV), from outside of Bellevue downtown to Bellevue downtown
 124|0|Escort trips with auto mode (SOV/LOV/HOV), from outside of Bellevue downtown to Bellevue downtown
-125|0|From outside of Bellevue downtown to Bellevue Square
+125|2.0|From outside of Bellevue downtown to Bellevue Square
 
 
 ## Work_Location_Choice
 Modify the coefficients below in WorkLocationModel.F12 to add additional utility to the work location choice.  
 
-Coefficient | Default Value | Description
+Variable    | Coeff Default Value | Description
 ------------|---------------|------------
-49|0|Live in Kitsap county, work not in Kitsap county
+49|-4.0|Live in Kitsap county, work not in Kitsap county
 91|0|Live in eastside, work in eastside
 92|0|Live in Tacoma, work in Kitsap county
 93|0|Live in Everett/Lynnwood (BKRDistrict 2), work in Everett/Lynnwood (BKRDistrict 2) 
