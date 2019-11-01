@@ -15,11 +15,30 @@ If a variable is missing from F12 file, it means this variable is not in use. It
 
 
 ## Other_Home_Based_Tour_Mode_Choice
-The customization will add additional utility to bus (light rail, commute rail and ferry not included), if coefficients of the district specific variables are set to non-zero.  
-Two kinds of variables are available: Origin district variable and destination district variable. 
+## School_Tour_Mode_Choice
+## Work_Tour_Mode_Choice
 
+The customization will add additional utility to bus (light rail, commute rail and ferry not included), if coefficients of the district specific variables are set to non-zero. District specific variables are available for origin and destination. Customization for the three modules are carried over from SoundCast.  
+Variables are saved in OtherHomeBasedTourModeModel.F12, or SchoolTourModeModel.F12, or WorkTourModeModel.F12
 
-OtherHomeBasedTourModeModel.F12
+BKRDistrict ID| Descritioin|Origin Specific Variable | Destination Specific Variable
+--------------|------------|-------------------------|-------------------------------
+1|Most Snohomish county (excluded 2)  | 201 | 301 
+2|Everett, Mukilteo, Lynnwood, Edmonds| 202 | 302 
+3|North Seattle                       | 203 | 303
+4|Seattle downtown                    | 204 | 304
+5|South Seattle                       | 205 | 305
+7|South King county                   | 207 | 307
+8|Tacoma                              | 208 | 308
+9|Kitsap county north                 | 209 | 309
+10|Pierce county                      | 210 | 310  
+11|West Pierce county                 | 211 | 311
+60|Other King county                  | 206 | 306
+61|Bellevue (Downtown excluded)       | 206 | 306
+62|Bellevue Downtown                  | 206 | 306
+63|Kirkland                           | 206 | 306
+64|Redmond                            | 206 | 306
+65|Other eastside area                | 206 | 306
 
 ## Other_Tour_Destination_Choice
 Modify coefficients below in OtherTourDestinationModel.F12 to add additional utility to the other tour destination choic(Make it more attractive). 
@@ -38,8 +57,6 @@ Coefficient | Default Value | Description
 124|0|Escort trips with auto mode (SOV/LOV/HOV), from outside of Bellevue downtown to Bellevue downtown
 125|0|From outside of Bellevue downtown to Bellevue Square
 
-## School_Tour_Mode_Choice
-SchoolTourModeModel.F12
 
 ## Work_Location_Choice
 Modify the coefficients below in WorkLocationModel.F12 to add additional utility to the work location choice.  
@@ -58,8 +75,6 @@ Coefficient | Default Value | Description
 100|0|Live in Kitsap county, work in Seattle CBD
 101|0|Destined to Bellevue downtown
 
-## Work_Tour_Mode_Choice
-WorkTourModeModel.F12
 
 
 
