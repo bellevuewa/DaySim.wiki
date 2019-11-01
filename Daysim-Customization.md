@@ -11,10 +11,14 @@ The following modules have been customized. Additional utilities have been added
 
 BKRDistrict, a TAZ attribute, divides the modeling area (PSRC region) into multiple districts. The BKRDistrict definition can be found [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System/taz-jurisdiction-subarea-and-other-districts). BKRDistrict is used in choice model customization to adjust flows between BKRDistricts.  
 
-If a coefficient is missing from F12 file, it means this coefficient is not in use. It is equivalent to set its value to zero.  
+If a variable is missing from F12 file, it means this variable is not in use. It is equivalent to set its coefficient value to zero.  
 
 
 ## Other_Home_Based_Tour_Mode_Choice
+The customization will add additional utility to bus (light rail, commute rail and ferry not included), if coefficients of the district specific variables are set to non-zero.  
+Two kinds of variables are available: Origin district variable and destination district variable. 
+
+
 OtherHomeBasedTourModeModel.F12
 
 ## Other_Tour_Destination_Choice
