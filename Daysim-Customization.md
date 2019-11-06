@@ -13,6 +13,7 @@ BKRDistrict, a TAZ attribute, divides the modeling area (PSRC region) into multi
 
 If a variable is missing from F12 file, it means this variable is not in use. It is equivalent to set its coefficient value to zero.  
 
+BKR.dll incorporates all customizations developed in PSRC.dll. 
 
 ## Other_Home_Based_Tour_Mode_Choice
 ## School_Tour_Mode_Choice
