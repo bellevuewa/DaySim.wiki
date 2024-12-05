@@ -1,4 +1,4 @@
-Daysim executables can be upgraded through visual studio compilers. Before the recompile, we need to sync our fork with upstream first. 
+Daysim executables can be updated using visual studio compilers. Before recompiling, ensure that your fork is synchronized with the upstream repository.  
 
 Error:  
 ![image](https://github.com/user-attachments/assets/1d43f061-bc70-47af-ac31-833117e1f968)
@@ -10,11 +10,11 @@ a.	This will open a window listing all the NuGet packages that the solution uses
 b.	Click on “Updates” and update all the packages for which the latest versions are available.  
 
 ## Daysim Versions
-In newer version, there is an option `-v` to show the commit hash tag. 
+In newer version, there is an option `-v` to show the commit hash tag.  
 `daysim -v`  
 
 ## New Daysim Configuration Variables
-The daysim log file includes all available configuration variables. You can manually add any new configuration variables to `daysim_configuration_template.properties`.
+The daysim log file lists all available configuration variables. To include new configuration variables, you can manually add them to the `daysim_configuration_template.properties` file.
 
 
 
