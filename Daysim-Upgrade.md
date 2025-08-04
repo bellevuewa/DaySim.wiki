@@ -1,4 +1,4 @@
-Daysim executables can be updated using visual studio compilers. Before recompiling, ensure that your fork is synchronized with the upstream repository.  
+Daysim executables can be updated using visual studio compilers. Before recompiling, ensure that your fork is synchronized with the remote repository.  
 
 Error:  
 ![image](https://github.com/user-attachments/assets/1d43f061-bc70-47af-ac31-833117e1f968)
