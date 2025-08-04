@@ -14,7 +14,7 @@ In newer version, there is an option `-v` to show the commit hash tag.
 `daysim -v`  
 
 ## New Daysim Configuration Variables
-The daysim log file lists all available configuration variables. To include new configuration variables, you can manually add them to the `daysim_configuration_template.properties` file.
+The daysim log file lists all available configuration variables. Daysim log file, by default, is saved in `outputs` folder. The file name starts withs `run_` followed by a timestamp. To include new configuration variables, you can manually add them to the `daysim_configuration_template.properties` file.
 
 
 
