@@ -1,4 +1,4 @@
-Ccoefficient files are also called .F12 files, located in the `inputs\Ccoefficients` folder. They supply coefficients to a number of models inside Daysim.  
+Ccoefficient files are also called .F12 files, located in the `inputs\coefficients` folder. They supply coefficients to a number of models inside Daysim.  
 
 ## FILE FORMAT
 Each line of a .F12 file is similar as this:  
