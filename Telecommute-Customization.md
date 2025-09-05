@@ -34,3 +34,11 @@ Step 3: add the following code to `IndividualPersonDayPatternModel.RunWorkAtHome
         // End of COB addition
 
  Step 4: add the variables as attributes to `Daysim.Framework.Core.Configuration`.  
+ 
+        // The following three coefficients were added by Hu Dong, COB, 7/31/2025
+        [XmlAttribute]
+        public double WorkAtHome_OutsideofKingCountyCoefficient { get; set; } = 0.0;
+        [XmlAttribute]
+        public double WorkAtHome_InsideBKRCoefficient { get; set; } = 0.0;
+        [XmlAttribute]
+        public double WorkAtHome_RestofKingCountyCoefficient { get; set; } = 0.0;
