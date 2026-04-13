@@ -95,6 +95,21 @@ Variable ID | Variable Label | Mode | for What District
 307|tnc-dist65con|TNC|65
 308|tnc-BKRcon|TNC|61, 62, 63, 64 (BKR)
 309|dt-BKRcon |PnR|61, 62, 63, 64 (BKR)
+310 | da-dist66con | SOV | 66
+311 | sr2-dist66con | HOV2| 66
+312 | sr3-dist66con | HOV3 | 66
+313 | tr-dist66con | Bus Only | 66
+314 | bi-dist66con | Bike | 66
+315 | wk-dist66con | Walk | 66
+316 | tnc-dist66con | TNC | 66
+317 | lrt-dist60con | LRT | 60
+318 | lrt-dist61con | LRT | 61
+319 | lrt-dist62con | LRT | 62
+320 | lrt-dist63con | LRT | 63
+321 | lrt-dist64con | LRT | 64
+322 | lrt-dist65con | LRT | 65
+323 | lrt-BKRcon | LRT | 61, 62, 63, 64 (BKR)
+324 | lrt-dist66con | LRT | 66
 
 ## Other_Tour_Destination_Choice
 Modify coefficients below in OtherTourDestinationModel.F12 to add additional utility to the other tour destination choic(Make it more attractive). 
