@@ -9,8 +9,8 @@ This wiki page documents important aspects of the telecommute model implemented 
 Step 2: add the following variables to the daysim's configuration template file.  
 
 WorkAtHome_OutsideofKingCountyCoefficient = -0.9  
-WorkAtHome_InsideBKRCoefficient = 1  
-WorkAtHome_RestofKingCountyCoefficient = 1  
+WorkAtHome_InsideBKRCoefficient = 0  
+WorkAtHome_RestofKingCountyCoefficient = 0  
 
 They are the variables to be used to adjust telecommute share in specific region.  
 
