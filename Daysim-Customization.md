@@ -39,8 +39,8 @@ BKRDistrict ID| Descritioin|Origin Specific Variable | Destination Specific Vari
 62|Bellevue Downtown                  | 206 | x06
 63|Kirkland                           | 206 | x06
 64|Redmond (Downtown excluded)        | 206 | x06
-65|Other eastside area (currently unused)| 206 | x06
-66|Redmond Downtown                   | 206 | x06
+65|Redmond Downtown | 206 | x06
+66|Other eastside area (currently unused)| 206 | x06
 
 In addition, the following variables are added to **OtherHomeBasedTourModeModel.F12** and **WorkTourModeModel.F12**.  
 Variable ID | Variable Label | Mode | for What District
